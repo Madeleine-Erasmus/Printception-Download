@@ -18,19 +18,23 @@ Older versions and release notes: [Releases](https://github.com/Madeleine-Erasmu
 4. Click **Install** and accept the administrator prompt when Windows asks (it is needed to create the printers).
 5. Printception opens when setup finishes and starts with Windows from then on (optional).
 
-Running the setup again updates Printception and repairs the printers.
+**Updating:** download the latest setup and run it again. It replaces the program and repairs the printers;
+your saved slips are kept.
+
+**Coming from the old "Slip Viewer"?** The setup removes it (program, shortcuts and the virtualSlip printers) and
+moves your saved slips across. In Arch POS, change the Receipt / Credit Note printer to **PrintceptionArch**.
 
 ## What gets installed
 
 | Item | Use it for |
 |---|---|
-| Printer **virtualSlip** | Apps that send raw ESC/POS to a Windows printer |
-| Printer **virtualSlip-Arch** | Arch POS: set the Receipt (and Credit Note) printer to this one |
-| Printer **virtualSlip-Epson** | Graphical slips (only if the Epson TM driver is installed) |
-| Printer **virtualSlip-A4** | Full-page A4 documents (Windows 10 / 11) |
+| Printer **PrintceptionSlip** | Apps that send raw ESC/POS to a Windows printer |
+| Printer **PrintceptionArch** | Arch POS: set the Receipt (and Credit Note) printer to this one |
+| Printer **PrintceptionEpson** | Graphical slips (only if the Epson TM driver is installed) |
+| Printer **PrintceptionA4** | Full-page A4 documents (Windows 10 / 11) |
 | **LPT1** | Apps that write straight to LPT1 |
 
-Jobs show up in the Printception window and are saved in `Documents\SlipViewer\Jobs`.
+Jobs show up in the Printception window and are saved in `Documents\Printception\Jobs`.
 
 ## Requirements
 
